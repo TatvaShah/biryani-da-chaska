@@ -1,0 +1,147 @@
+{
+ "/images/logo.jpg": {
+  "w": 822,
+  "h": 822,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   822
+  ],
+  "base": "/images/_opt/logo.f4b8d62a6f",
+  "stamp": "f4b8d62a6f"
+ },
+ "/images/og-photo.jpg": {
+  "w": 480,
+  "h": 630,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/og-photo.66b8efa5be",
+  "stamp": "66b8efa5be"
+ },
+ "/images/post-1.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-1.4b8c46025f",
+  "stamp": "4b8c46025f"
+ },
+ "/images/post-2.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-2.e32f8755b6",
+  "stamp": "e32f8755b6"
+ },
+ "/images/post-3.jpg": {
+  "w": 480,
+  "h": 853,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-3.7196a6c772",
+  "stamp": "7196a6c772"
+ },
+ "/images/post-4.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-4.9c0b8ea8a5",
+  "stamp": "9c0b8ea8a5"
+ },
+ "/images/post-5.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-5.d7096e54b4",
+  "stamp": "d7096e54b4"
+ },
+ "/images/post-6.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-6.c6352b5163",
+  "stamp": "c6352b5163"
+ },
+ "/images/post-7.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-7.f99d6875f7",
+  "stamp": "f99d6875f7"
+ },
+ "/images/post-8.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-8.7b62f1a5bc",
+  "stamp": "7b62f1a5bc"
+ },
+ "/images/post-9.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-9.94a1307287",
+  "stamp": "94a1307287"
+ }
+}
